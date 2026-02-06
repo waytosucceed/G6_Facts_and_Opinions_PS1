@@ -1,0 +1,231 @@
+{
+  "heading": "G6_Facts and Opinions_mcqs",
+  "topics": [
+    {
+      "heading": "Facts and Opinions",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["Which is a fact about the solar system?"],
+    "options": [
+      { "text": "The Sun is the centre of the solar system." },
+      { "text": "Mars is the most interesting planet to explore." },
+      { "text": "Every planet in the solar system has moons." },
+      { "text": "Saturn’s rings are the most beautiful feature in space." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": ["Which statement is an opinion about art?"],
+    "options": [
+      { "text": "Art can be created using various materials, like paint and clay." },
+      { "text": "Painting is the most creative form of art." },
+      { "text": "Some artists become famous for their unique styles." },
+      { "text": "Museums display works of art for people to see." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": ["Which of these is a fact about time zones?"],
+    "options": [
+      { "text": "Some countries have more than one-time zone." },
+      { "text": "Time zones are confusing for travellers." },
+      { "text": "Everyone should follow the same time zone." },
+      { "text": "Time zones are based on the position of the Sun." }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 4,
+    "question": ["Which is an opinion about climate change?"],
+    "options": [
+      { "text": "The Earth’s temperature has increased over the past century." },
+      { "text": "Climate change is the most serious problem facing humanity." },
+      { "text": "Burning fossil fuels releases greenhouse gases." },
+      { "text": "Scientists study climate change to predict future weather patterns." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": ["Which sentence is a fact about flowers?"],
+    "options": [
+      { "text": "Flowers are used to express emotions in many cultures." },
+      { "text": "Roses are the most romantic flowers." },
+      { "text": "Some flowers bloom only at night." },
+      { "text": "Flowers make the world a better place." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": ["Which of these is a fact about technology?"],
+    "options": [
+      { "text": "Technology makes life easier for everyone." },
+      { "text": "Computers can process information faster than humans." },
+      { "text": "Smartphones are the most useful devices." },
+      { "text": "Technology is always improving." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": ["Which statement is an opinion about the weather?"],
+    "options": [
+      { "text": "Rain helps plants grow." },
+      { "text": "Snowfall is the most beautiful type of weather." },
+      { "text": "Wind speeds are measured using an anemometer." },
+      { "text": "Thunderstorms can cause power outages." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": ["What is a fact about transportation?"],
+    "options": [
+      { "text": "Trains are more enjoyable to travel on than cars." },
+      { "text": "Bicycles are the best mode of transport for short distances." },
+      { "text": "Aeroplanes fly faster than cars travel on roads." },
+      { "text": "Cars are the most common form of transportation." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": ["Which is an opinion about forests?"],
+    "options": [
+      { "text": "Forests are home to many different species of plants and animals." },
+      { "text": "Forests are the most peaceful places on Earth." },
+      { "text": "Some forests are called rainforests because they receive heavy rainfall." },
+      { "text": "Forests play a key role in balancing the Earth's oxygen levels." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": ["Which is a fact about music?"],
+    "options": [
+      { "text": "Music is created by combining sounds in an organised way." },
+      { "text": "Jazz is the most expressive music genre." },
+      { "text": "Everyone should listen to music daily." },
+      { "text": "Playing music requires a lot of talent." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": ["Which sentence is a fact?"],
+    "options": [
+      { "text": "Penguins are the cutest birds on Earth." },
+      { "text": "Penguins make the best pets for children." },
+      { "text": "Penguins should be everyone's favourite animal." },
+      { "text": "Penguins are flightless birds that live in the Southern Hemisphere." }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 12,
+    "question": ["Which of the following is an opinion?"],
+    "options": [
+      { "text": "The Great Wall of China is over 13,000 miles long." },
+      { "text": "The Great Wall of China is an extraordinary sight to see." },
+      { "text": "The Great Wall of China was built to protect against invasions." },
+      { "text": "The Great Wall of China is located in northern China." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": ["Which sentence is a fact about planets?"],
+    "options": [
+      { "text": "Jupiter is the largest planet in the solar system." },
+      { "text": "Saturn's rings are the most beautiful feature in space." },
+      { "text": "Mars is the most interesting planet to explore." },
+      { "text": "Every planet is equally important." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": ["Which statement is an opinion about the ocean?"],
+    "options": [
+      { "text": "Oceans cover more than 70% of the Earth's surface." },
+      { "text": "The Pacific Ocean is the largest ocean in the world." },
+      { "text": "Oceans are the most mysterious parts of our planet." },
+      { "text": "The deepest part of the ocean is the Mariana Trench." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": ["Which is a fact about space?"],
+    "options": [
+      { "text": "Space exploration is the greatest achievement of humanity." },
+      { "text": "The Milky Way is a spiral galaxy containing billions of stars." },
+      { "text": "Space is more exciting than the ocean." },
+      { "text": "Everyone should learn more about space." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": ["Which is an opinion about books?"],
+    "options": [
+      { "text": "Books can be made from paper, cloth, or leather." },
+      { "text": "Reading fiction is better than reading non-fiction." },
+      { "text": "Some books are written in multiple languages." },
+      { "text": "Libraries store thousands of books for readers." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": ["Which of these is a fact about the weather?"],
+    "options": [
+      { "text": "Thunderstorms are more exciting than sunny days." },
+      { "text": "Snowfall is the most beautiful form of weather." },
+      { "text": "Everyone should love rainy weather." },
+      { "text": "Weather is caused by changes in the Earth's atmosphere." }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 18,
+    "question": ["Which statement is a fact about food?"],
+    "options": [
+      { "text": "Fruits are a healthy source of vitamins." },
+      { "text": "Pizza is the most delicious food in the world." },
+      { "text": "Spicy food tastes better than sweet food." },
+      { "text": "Vegetables should be eaten every day." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 19,
+    "question": ["Which situation best shows the meaning of \"get your act together\"?"],
+    "options": [
+      { "text": "A student keeps forgetting homework" },
+      { "text": "A student organises notes and studies regularly" },
+      { "text": "A student sleeps during class" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": ["What does the idiom \"cost an arm and a leg\" mean?"],
+    "options": [
+      { "text": "To hurt someone badly" },
+      { "text": "To take a long time" },
+      { "text": "To be very expensive" }
+    ],
+    "answer": 2
+  }
+]
+
+
+
+    }
+  ]
+}
